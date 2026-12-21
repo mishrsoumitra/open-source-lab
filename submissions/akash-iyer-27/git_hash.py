@@ -32,6 +32,10 @@ def tree_hash(files: dict) -> str:
     header = f"tree {len(content)}\0".encode("utf-8")
     return hashlib.sha1(header + content).hexdigest()
 
+    content = b"".join(entries)
+    header = f"tree {len(content)}\0".encode("utf-8")
+    return hashlib.sha1(header + content).hexdigest()
+
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("usage: python3 git_hash.py FILE [FILE ...]")
