@@ -7,3 +7,4 @@
 - One thing its CONTRIBUTING file asks: it ask me to install the required depedencies like After cloning React, run yarn to fetch its dependencies.
 
 
+
