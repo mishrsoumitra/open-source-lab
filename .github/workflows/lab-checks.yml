@@ -32,14 +32,14 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Get the lab's own checks from main
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           path: lab
           persist-credentials: false
 
       - name: Get the pull request
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           path: pr
           fetch-depth: 0
