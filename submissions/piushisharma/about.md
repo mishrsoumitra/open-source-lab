@@ -1,7 +1,7 @@
 # About me
 
 - GitHub username: piushisharma
-- A tool I use: microsoft/vscode
-- Its license: MIT License
-- Link to its license file: https://github.com/microsoft/vscode/blob/main/LICENSE.txt
-- One thing its CONTRIBUTING file asks: It ask not to open a GitHub issue just to ask a general question.
+- A tool I use: cpython
+- Its license: PYTHON SOFTWARE FOUNDATION LICENSE VERSION 2
+- Link to its license file: https://github.com/python/cpython/blob/main/LICENSE
+- One thing its CONTRIBUTING file asks: It asks contributors to read the Python Developer's Guide before contibuting.
