@@ -1,0 +1,4 @@
+- GitHub username: someone hide-2-ops
+- A tool I use: Visual Studio Code
+- Its license: MIT License
+- Link to its license file: https://github.com/microsoft/vscode/blob/main/LICENSE.txt
