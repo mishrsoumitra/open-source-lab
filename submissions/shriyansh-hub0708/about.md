@@ -1,0 +1,5 @@
+- Github username: shriyansh-hub0708 
+- A tool I use: VS Code
+- Its License : MIT License 
+- link to its license file: https://github.com/shriyansh-hub0708/open-source-lab/blob/main/LICENSE
+- One thing its CONTRIBUTING file asks: One thing the CONTRIBUTING file asks contributors to do is create a separate branch for every task or issue. This helps keep different changes organised and makes it easier for maintainers to review each contribution without confusion.
