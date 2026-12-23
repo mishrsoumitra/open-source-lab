@@ -1,0 +1,5 @@
+- **GitHub username:** [@Shaurya818](https://github.com/Shaurya818)
+- **A tool I use:** Visual Studio Code
+- **Its license:** MIT licence
+- **Link to its license file:** https://github.com/microsoft/vscode/blob/main/LICENSE.txt
+- **One thing its CONTRIBUTING file asks:** It tells how we should make a PR and how to make an opensource contribution
